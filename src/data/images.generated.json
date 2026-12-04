@@ -1,0 +1,233 @@
+{
+  "aahar-welcome": {
+    "width": 780,
+    "height": 1688,
+    "widths": [
+      360,
+      640
+    ]
+  },
+  "antar-explore": {
+    "width": 780,
+    "height": 1688,
+    "widths": [
+      360,
+      640
+    ]
+  },
+  "antar-home": {
+    "width": 780,
+    "height": 1688,
+    "widths": [
+      360,
+      640
+    ]
+  },
+  "antar-path": {
+    "width": 780,
+    "height": 1688,
+    "widths": [
+      360,
+      640
+    ]
+  },
+  "antar-practice": {
+    "width": 780,
+    "height": 1688,
+    "widths": [
+      360,
+      640
+    ]
+  },
+  "antar-welcome": {
+    "width": 780,
+    "height": 1688,
+    "widths": [
+      360,
+      640
+    ]
+  },
+  "grants": {
+    "width": 2742,
+    "height": 1874,
+    "widths": [
+      640,
+      1100,
+      1800
+    ]
+  },
+  "gridintel-anomalies": {
+    "width": 2880,
+    "height": 1800,
+    "widths": [
+      640,
+      1100,
+      1800
+    ]
+  },
+  "gridintel-dash": {
+    "width": 2880,
+    "height": 1800,
+    "widths": [
+      640,
+      1100,
+      1800
+    ]
+  },
+  "gridintel-demand": {
+    "width": 2880,
+    "height": 1800,
+    "widths": [
+      640,
+      1100,
+      1800
+    ]
+  },
+  "guardian-full": {
+    "width": 3420,
+    "height": 3934,
+    "widths": [
+      640,
+      1100,
+      1800
+    ]
+  },
+  "guardian-incidents": {
+    "width": 3420,
+    "height": 2100,
+    "widths": [
+      640,
+      1100,
+      1800
+    ]
+  },
+  "guardian-mission": {
+    "width": 2880,
+    "height": 1800,
+    "widths": [
+      640,
+      1100,
+      1800
+    ]
+  },
+  "guardian-trends": {
+    "width": 3420,
+    "height": 1902,
+    "widths": [
+      640,
+      1100,
+      1800
+    ]
+  },
+  "logiintel-anomalies": {
+    "width": 2880,
+    "height": 1800,
+    "widths": [
+      640,
+      1100,
+      1800
+    ]
+  },
+  "logiintel-dash": {
+    "width": 2880,
+    "height": 1800,
+    "widths": [
+      640,
+      1100,
+      1800
+    ]
+  },
+  "logiintel-demand": {
+    "width": 2880,
+    "height": 1800,
+    "widths": [
+      640,
+      1100,
+      1800
+    ]
+  },
+  "mentor-splash": {
+    "width": 480,
+    "height": 1080,
+    "widths": [
+      360,
+      480
+    ]
+  },
+  "nutriora-agent": {
+    "width": 780,
+    "height": 1688,
+    "widths": [
+      360,
+      640
+    ]
+  },
+  "nutriora-home": {
+    "width": 780,
+    "height": 1688,
+    "widths": [
+      360,
+      640
+    ]
+  },
+  "nutriora-scan": {
+    "width": 780,
+    "height": 1688,
+    "widths": [
+      360,
+      640
+    ]
+  },
+  "nutriora-track": {
+    "width": 780,
+    "height": 1688,
+    "widths": [
+      360,
+      640
+    ]
+  },
+  "nutriora-welcome": {
+    "width": 780,
+    "height": 1688,
+    "widths": [
+      360,
+      640
+    ]
+  },
+  "portrait-cutout": {
+    "width": 1254,
+    "height": 1254,
+    "widths": [
+      420,
+      720,
+      1000
+    ]
+  },
+  "portrait": {
+    "width": 1254,
+    "height": 1254,
+    "widths": [
+      420,
+      720,
+      1000
+    ]
+  },
+  "promptforge": {
+    "width": 2880,
+    "height": 1800,
+    "widths": [
+      640,
+      1100,
+      1800
+    ]
+  },
+  "tenura": {
+    "width": 2880,
+    "height": 1800,
+    "widths": [
+      640,
+      1100,
+      1800
+    ]
+  }
+}
