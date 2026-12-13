@@ -1,12 +1,4 @@
 {
-  "aahar-welcome": {
-    "width": 780,
-    "height": 1688,
-    "widths": [
-      360,
-      640
-    ]
-  },
   "antar-explore": {
     "width": 780,
     "height": 1688,
@@ -155,40 +147,64 @@
     ]
   },
   "nutriora-agent": {
-    "width": 780,
-    "height": 1688,
+    "width": 1170,
+    "height": 2532,
     "widths": [
       360,
       640
     ]
   },
-  "nutriora-home": {
-    "width": 780,
-    "height": 1688,
+  "nutriora-approval": {
+    "width": 1170,
+    "height": 2532,
+    "widths": [
+      360,
+      640
+    ]
+  },
+  "nutriora-autonomy": {
+    "width": 1170,
+    "height": 2532,
     "widths": [
       360,
       640
     ]
   },
   "nutriora-scan": {
-    "width": 780,
-    "height": 1688,
+    "width": 1170,
+    "height": 2532,
     "widths": [
       360,
       640
     ]
   },
-  "nutriora-track": {
-    "width": 780,
-    "height": 1688,
+  "nutriora-search": {
+    "width": 1170,
+    "height": 2532,
     "widths": [
       360,
       640
     ]
   },
-  "nutriora-welcome": {
-    "width": 780,
-    "height": 1688,
+  "nutriora-today": {
+    "width": 1170,
+    "height": 2532,
+    "widths": [
+      360,
+      640
+    ]
+  },
+  "nutriora-tracking": {
+    "width": 1170,
+    "height": 2532,
+    "widths": [
+      360,
+      640
+    ]
+  },
+  "nutriora-trends": {
+    "width": 1170,
+    "height": 2532,
     "widths": [
       360,
       640

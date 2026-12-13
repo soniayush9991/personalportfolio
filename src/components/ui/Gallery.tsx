@@ -17,7 +17,7 @@ export default function Gallery({ shots }: { shots: Shot[] }) {
 
   return (
     <>
-      <ul className={`grid gap-4 ${shots.length > 1 ? "sm:grid-cols-2" : ""}`}>
+      <ul className={`grid gap-4 ${shots.length > 2 && shots.every((s) => isTall(s.image)) ? "sm:grid-cols-3" : shots.length > 1 ? "sm:grid-cols-2" : ""}`}>
         {shots.map((s, i) => (
           <li key={s.image}>
             <figure>

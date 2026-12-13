@@ -119,6 +119,7 @@ export const caseStudies: CaseStudy[] = [
           { value: "7,000+", label: "Stakeholders" },
           { value: "250,000", label: "Monthly spot assessments" },
           { value: "85,000", label: "Schools covered" },
+          { value: "4M+", label: "Students impacted" },
           { value: "72%", label: "Q2 average unique school coverage", note: "vs. 53% previous annual average" },
           { value: "40%+", label: "Year-on-year improvement in unique school coverage" },
         ],

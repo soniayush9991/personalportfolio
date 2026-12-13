@@ -26,7 +26,7 @@ export default function Apps() {
           <PhonePair
             priority
             images={[
-              { image: "nutriora-home", alt: "Nutriora home screen" },
+              { image: "nutriora-today", alt: "Nutriora Today screen" },
               { image: "antar-welcome", alt: "Antar Yatra welcome screen" },
             ]}
           />

@@ -1,4 +1,4 @@
-import { ArrowRight, BarChart3, Bot, Box, LayoutDashboard, School, Smartphone, Target, Users, Workflow, Zap } from "lucide-react";
+import { ArrowRight, BarChart3, Bot, Box, LayoutDashboard, Map, Rocket, School, Smartphone, TrendingUp, Workflow, Zap } from "lucide-react";
 import { Link } from "react-router-dom";
 import { apps } from "@/data/apps";
 import { caseStudies } from "@/data/caseStudies";
@@ -11,7 +11,7 @@ import Ridge from "@/components/ui/Ridge";
 import SectionHeader from "@/components/ui/SectionHeader";
 import VisualView from "@/components/ui/VisualView";
 
-const metricIcons = { users: Users, school: School, chart: BarChart3, target: Target };
+const metricIcons = { roadmap: Map, growth: TrendingUp, scale: School, build: Rocket };
 const capabilityIcons = { product: Bot, strategy: Box, automation: Workflow, data: BarChart3 };
 const pillars = [
   { label: "Product Management", Icon: Box, place: "sm:right-0 sm:top-8" },
@@ -79,24 +79,21 @@ function Impact() {
           {impactMetrics.map((m) => {
             const Icon = metricIcons[m.icon];
             return (
-              <li key={m.label} className="flex min-w-0 flex-col gap-x-4 sm:flex-row lg:border-l lg:border-line lg:pl-5 lg:first:border-0 lg:first:pl-0">
-                <Icon size={28} aria-hidden="true" className="mb-2 shrink-0 text-primary sm:mt-1" />
-                <p className="min-w-0">
-                  <span className="block text-2xl font-extrabold tracking-tight sm:text-3xl">{m.value}</span>
-                  <span className="block text-sm text-ink-soft">{m.label}</span>
-                  {m.note && <span className="block text-xs text-ink-soft">{m.note}</span>}
-                </p>
+              <li key={m.label} className="min-w-0 lg:border-l lg:border-line lg:pl-5 lg:first:border-0 lg:first:pl-0">
+                <Link to={m.to} className="group flex h-full flex-col gap-x-4 rounded-xl sm:flex-row">
+                  <Icon size={28} aria-hidden="true" className="mb-2 shrink-0 text-primary sm:mt-1" />
+                  <span className="min-w-0">
+                    <span className="block text-2xl font-extrabold tracking-tight group-hover:text-primary sm:text-3xl">{m.value}</span>
+                    <span className="block text-sm font-semibold">{m.label}</span>
+                    <span className="block text-xs text-ink-soft">{m.note}</span>
+                  </span>
+                </Link>
               </li>
             );
           })}
         </ul>
       </div>
-      <p className="mt-3 text-center text-xs text-ink-soft">
-        Platform and programme scale from my work on Shiksha MP.{" "}
-        <Link to="/case-studies/shiksha-mp#role" className="font-semibold text-primary-hover underline underline-offset-2">
-          See my role
-        </Link>
-      </p>
+      <p className="mt-3 text-center text-xs text-ink-soft">Across consulting, e-commerce, public-sector technology and independent building. Select a figure to see the work behind it.</p>
     </section>
   );
 }

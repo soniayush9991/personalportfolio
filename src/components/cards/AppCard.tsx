@@ -2,6 +2,7 @@ import { ArrowRight, Check } from "lucide-react";
 import { Link } from "react-router-dom";
 import type { App } from "@/data/types";
 import ExternalLink from "../ui/ExternalLink";
+import Gallery from "../ui/Gallery";
 import Status, { Tags } from "../ui/Status";
 import VisualView from "../ui/VisualView";
 
@@ -44,6 +45,43 @@ export default function AppCard({ app, flip }: { app: App; flip?: boolean }) {
           </div>
         )}
       </div>
+      {app.deepDives?.map((d) => <DeepDive key={d.title} {...d} />)}
     </article>
+  );
+}
+
+function DeepDive({ title, steps, modesTitle, modes, screens, caption }: NonNullable<App["deepDives"]>[number]) {
+  return (
+    <div className="order-last min-w-0 border-t border-line px-2 pb-3 pt-7 lg:col-span-2 lg:px-4">
+      <h3 className="text-lg font-bold">{title}</h3>
+      {steps && (
+        <ol className="mt-4 grid gap-3 sm:grid-cols-2 lg:grid-cols-5">
+          {steps.map((s, i) => (
+            <li key={s.title} className="rounded-xl bg-surface-alt p-4">
+              <span aria-hidden="true" className="grid h-7 w-7 place-items-center rounded-lg bg-primary text-xs font-bold text-white">{i + 1}</span>
+              <p className="mt-3 text-sm font-bold">{s.title}</p>
+              <p className="mt-1 text-[0.8125rem] leading-relaxed text-ink-soft">{s.body}</p>
+            </li>
+          ))}
+        </ol>
+      )}
+      {modes && (
+        <>
+          <h4 className="mt-8 font-bold">{modesTitle}</h4>
+          <dl className="mt-4 grid gap-3 md:grid-cols-3">
+            {modes.map((m) => (
+              <div key={m.title} className="rounded-xl border border-primary/20 bg-pale/50 p-4">
+                <dt className="text-sm font-bold text-primary-hover">{m.title}</dt>
+                <dd className="mt-1 text-[0.8125rem] leading-relaxed text-ink-soft">{m.body}</dd>
+              </div>
+            ))}
+          </dl>
+        </>
+      )}
+      <div className={steps ? "mt-8" : "mt-4"}>
+        <Gallery shots={screens} />
+      </div>
+      {caption && <p className="mt-4 text-xs leading-relaxed text-ink-soft">{caption}</p>}
+    </div>
   );
 }

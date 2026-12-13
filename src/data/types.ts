@@ -90,6 +90,15 @@ export interface App {
   link?: Link;
   caseStudy?: string;
   note?: string;
+  /** Optional deeper look shown under the card. */
+  deepDives?: {
+    title: string;
+    steps?: Block[];
+    modesTitle?: string;
+    modes?: Block[];
+    screens: Shot[];
+    caption?: string;
+  }[];
 }
 
 export interface Platform {
