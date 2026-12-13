@@ -5,7 +5,7 @@ import type { Metric } from "./types";
 export const site = {
   name: "Ayush Soni",
   wordmark: "Ayush",
-  url: "https://soniayush.lovable.app",
+  url: "https://personalportfolio-peach-three.vercel.app",
   roles: ["AI Generalist", "Product Manager", "Problem Solver"],
   email: "soniayush9991@gmail.com",
   linkedin: "https://www.linkedin.com/in/ayush9991/",
