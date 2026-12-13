@@ -21,10 +21,10 @@ export const caseStudies: CaseStudy[] = [
     organisation: "Central Square Foundation",
     period: "Jan 2024 – Oct 2026 (my involvement)",
     cardMetrics: [
-      { value: "52", label: "Districts" },
+      { value: "55", label: "Districts" },
       { value: "85,000+", label: "Schools covered" },
       { value: "250,000", label: "Monthly spot assessments" },
-      { value: "72%", label: "Unique school coverage, Q2", note: "vs. 53% previous annual average" },
+      { value: "80%", label: "Unique school coverage", note: "Up from a 67% prior-year peak" },
     ],
     visual: {
       type: "schematic",
@@ -35,7 +35,7 @@ export const caseStudies: CaseStudy[] = [
     links: [],
     overview: [
       "Shiksha MP is the digital layer through which Madhya Pradesh monitors how Foundational Literacy and Numeracy is being implemented in schools.",
-      "I led product management and technology development for the platform, which has been adopted across 52 districts by more than 7,000 stakeholders.",
+      "I owned product management and technology development for the platform, which serves 35,000 officers across 55 districts, 80,000 teachers and 4 million students.",
     ],
     context: [
       "In August 2024, responsibility for the technology transitioned from The Education Alliance to Central Square Foundation.",
@@ -56,7 +56,8 @@ export const caseStudies: CaseStudy[] = [
       summary: "Project Associate from January 2024, then Project Manager from April 2025, leading product management and technology development.",
       points: [
         "Redesigned the statewide dashboard and directed the dashboard and mobile app tech-stack overhaul.",
-        "Led an offline-first release with 3 engineers and 1 QA.",
+        "Led a pod of 3 engineers and 1 QA through roadmap, sprints, releases and field support.",
+        "Built KPI governance across 76 metrics, 20M+ academic records and 100K+ monthly qualitative observations.",
         "Managed technology development and delivery with the vendor.",
         "Drove monthly KPI reviews with district leadership.",
         "Ran a data-quality audit over 8 months to assess reliability and inform statewide strategy.",
@@ -71,10 +72,10 @@ export const caseStudies: CaseStudy[] = [
     solution: {
       intro: "The ecosystem connects field monitoring, assessment and state review in one flow.",
       features: [
-        { title: "School allocation", body: "Assigns schools for monitoring. Launched in July 2026." },
+        { title: "School allocation", body: "Distributes schools across primary mentors for full coverage. Launched in July 2026." },
         { title: "Ladder-based spot assessments", body: "Structured learning checks conducted during school visits. Launched in July 2026." },
         { title: "Monitoring dashboards", body: "District performance and 76 tracked KPIs in a shared view." },
-        { title: "Offline-first mobile app", body: "Field capture that keeps working through patchy connectivity." },
+        { title: "Offline-first mobile app", body: "Field capture that keeps working through patchy connectivity, with an adaptive assessment ladder and a UI aligned to classroom workflows." },
         { title: "KPI reviews", body: "A monthly review rhythm at district level." },
         { title: "Data quality and governance", body: "Audits and standard tools to keep reporting trustworthy." },
       ],
@@ -98,8 +99,8 @@ export const caseStudies: CaseStudy[] = [
     ],
     challenges: [
       { title: "Two transitions in under a year", body: "The product moved between technology owners (August 2024) and then between vendors (April 2025) while the programme depended on it." },
-      { title: "Performance in the field", body: "Slow loading made the app hard to use. The offline-first release brought load time from 8 minutes to 5 seconds." },
-      { title: "Adoption of reviews", body: "Review compliance started under 50% and was driven to about 90% through regular KPI reviews." },
+      { title: "Performance in the field", body: "Slow loading made the app hard to use. An API optimisation brought load time from 8 minutes to 5 seconds." },
+      { title: "Adoption of reviews", body: "Review compliance started at about 50% and was driven to about 90% through regular KPI reviews." },
     ],
     results: {
       summary: "My direct delivery is listed separately from programme-wide outcomes, which reflect the work of the state government, district teams, field staff and partners.",
@@ -107,21 +108,21 @@ export const caseStudies: CaseStudy[] = [
         heading: "Delivered under my product and project leadership",
         metrics: [
           { value: "8 min → 5 s", label: "App load time" },
-          { value: "99.75%", label: "Crash-free rate" },
-          { value: "<50% → ~90%", label: "KPI review compliance" },
+          { value: "99.75%", label: "Crash-free sessions", note: "Up from 88%" },
+          { value: "50% → ~90%", label: "KPI review compliance" },
           { value: "50k → 82k", label: "Monthly reporting entries", note: "Dashboard redesign period" },
         ],
       },
       programme: {
         heading: "Programme and platform outcomes",
         metrics: [
-          { value: "52", label: "Districts using the platform" },
-          { value: "7,000+", label: "Stakeholders" },
+          { value: "55", label: "Districts using the platform" },
+          { value: "35,000", label: "Officers served" },
+          { value: "80,000", label: "Teachers" },
           { value: "250,000", label: "Monthly spot assessments" },
           { value: "85,000", label: "Schools covered" },
           { value: "4M+", label: "Students impacted" },
-          { value: "72%", label: "Q2 average unique school coverage", note: "vs. 53% previous annual average" },
-          { value: "40%+", label: "Year-on-year improvement in unique school coverage" },
+          { value: "80%", label: "Unique school coverage", note: "Up from a 67% prior-year peak, in the first month of school allocation" },
         ],
       },
     },

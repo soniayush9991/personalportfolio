@@ -4,14 +4,11 @@
 
 | Topic | What the site shows | Other source says |
 |---|---|---|
-| Shiksha MP districts | 52 (brief) | Portfolio record: 55 districts |
-| Shiksha MP people | 7,000+ stakeholders (brief) | Portfolio record: 35,000 field officers (not shown) |
 | Marketplace scale | 20 → 4,000+ SKUs (resume) | Old portfolio project: 300 → 60,000+ items (not shown) |
 | Dusaan and Zinnov dates | Resume and portfolio agree | Design mock shows different dates (not used) |
 | Meditation app name | "Antar Yatra" (name in the product) | Brief calls it "Dhyan" |
 | Innovators Den "60% churn reduction" | Not shown | Old portfolio project claims it; the resume does not |
 
-Also check the two coverage comparisons: "72% vs. 53% previous annual average" and "40%+ year on year" use different bases.
 
 ## Wording drafted from your facts (please approve or rewrite)
 
@@ -25,14 +22,10 @@ Also check the two coverage comparisons: "72% vs. 53% previous annual average" a
 
 - **4M+ students impacted**: matches the resume (40 lakh students).
 
-## New resume vs Shiksha MP pages (the pages still show the older figures)
+## Shiksha MP figures
 
-| Topic | Shiksha MP pages | New resume |
-|---|---|---|
-| Districts | 52 | 55 |
-| People | 7,000+ stakeholders | 35K officers, 80K teachers (7,000 is monthly dashboard users) |
-| Unique school coverage | 72% vs. 53% previous annual average | 67% prior-year peak to 80% in first month |
-| What cut load time from 8 min to 5 s | Offline-first release | API optimisation |
+The pages now follow the resume (55 districts, 35K officers, 80K teachers, 67% to 80% coverage, load time from API optimisation).
+Not in the resume and kept from your brief: 85,000 schools, 250,000 monthly spot assessments, the Aug 2024 and Apr 2025 transitions, the July 2026 launch.
 
 ## Missing material
 
